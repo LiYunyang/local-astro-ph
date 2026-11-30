@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Sun Nov 29 19:31:26 CST 2026)
+## Latest Astro-ph Papers (Generated on Sun Nov 29 20:36:36 CST 2026)
 
 - **No Cluster Left Behind I: Joint Mass Calibration for Dark Energy Survey and South Pole Telescope Clusters**
 [https://arxiv.org/abs/2611.33522]
