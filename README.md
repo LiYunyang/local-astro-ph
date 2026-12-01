@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Mon Nov 30 19:41:16 CST 2026)
+## Latest Astro-ph Papers (Generated on Mon Nov 30 20:42:53 CST 2026)
 
 - **DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas**
 [https://arxiv.org/abs/2611.37914]
