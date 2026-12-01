@@ -1,6 +1,55 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Sun Nov 29 20:36:36 CST 2026)
+## Latest Astro-ph Papers (Generated on Mon Nov 30 19:41:16 CST 2026)
+
+- **DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas**
+[https://arxiv.org/abs/2611.37914]
+  + Daniel Gilman (9th author, Associate Fellow)
+
+- **Insights into planetary formation pathways from the resonantstate databases. II. Testing models against observed architectures**
+[https://arxiv.org/abs/2611.37822]
+  + Daniel Fabrycky? (12th author, Professor)
+
+- **Insights into planetary formation pathways from the resonantstate databases. I. The resonant state of observed systems**
+[https://arxiv.org/abs/2611.37819]
+  + Daniel Fabrycky? (9th author, Professor)
+
+- **Euclid. High signal-to-noise angular power spectrum reconstruction with limited sky coverage**
+[https://arxiv.org/abs/2611.37637]
+  + Marco Gatti? (6th author, KICP Fellow)
+  + Alberto Castellano Mora? (95th author, Associate Fellow)
+
+- **MAS SKY: On-sky demonstration of the MAS-CCD capabilities**
+[https://arxiv.org/abs/2611.36748]
+  + Agustin Lapi (1th author, Associate Fellow)
+  + Alex Drlica-Wagner (12th author, Senior Member)
+  + Juan  Estrada (13th author, Senior Associate)
+
+- **DECam Local Volume Exploration Magellanic Clouds (DELVE-MC) Survey Overview**
+[https://arxiv.org/abs/2611.36643]
+  + Alex Drlica-Wagner? (5th author, Senior Member)
+  + Guilherme Limberg? (13th author, KICP Fellow)
+  + Chin Yi Tan? (29th author, Graduate Student)
+
+- **DELVEing into the LMC and SMC extended stellar periphery: tidal forces and the Stream's stellar counterpart**
+[https://arxiv.org/abs/2611.36642]
+  + Alex Drlica-Wagner (4th author, Senior Member)
+
+- **The multi-wavelength evolution of the Luminous Red Nova AT2021aess**
+[https://arxiv.org/abs/2611.36057]
+  + Suyash Kumar? (24th author, Graduate Student)
+
+- **First Discovery of a Hot Subdwarf B Variable Star in a Young Open Cluster**
+[https://arxiv.org/abs/2611.35565]
+  + David Miller (3th author, Senior Member)
+
+- **A Featureless JWST NIRISS/SOSS Spectrum Reveals No Primary Atmosphere on the Hot Super-Earth TOI-1685b and Suggests Sequestration of Light Elements in the Interior**
+[https://arxiv.org/abs/2611.35331]
+  + Michael Radica (6th author, Postdoctoral Scholar)
+
+- **Missing Carbon on a sub-Neptune: The Carbon-poor, High-Metallicity Atmosphere of GJ 9827d**
+[https://arxiv.org/abs/2611.35110]
+  + Michael Radica (31th author, Postdoctoral Scholar)
 
 - **No Cluster Left Behind I: Joint Mass Calibration for Dark Energy Survey and South Pole Telescope Clusters**
 [https://arxiv.org/abs/2611.33522]
@@ -66,16 +115,4 @@
 [https://arxiv.org/abs/2611.26680]
   + Michael Zhang (1th author, Inaugural E. Margaret Burbidge Prize Postdoctoral Fellow)
   + Jacob L. Bean (7th author, Professor)
-
-- **Square Kilometre Array Science Data Challenge 3b: EoR inference**
-[https://arxiv.org/abs/2611.25823]
-  + Yunyang Li? (95th author, KICP Fellow)
-
-- **Model-Based Low-Order Wavefront Sensing and Control with a Fully Physical Digital Twin on MagAO-X**
-[https://arxiv.org/abs/2611.25423]
-  + Jianyu Long? (13th author, Graduate Student)
-
-- **Where Did the Angular Momentum Go? WASP-12 b May Have Circularized on a Retrograde Orbit**
-[https://arxiv.org/abs/2611.25203]
-  + Rafael Luque (19th author, Postdoctoral Scholar)
 
