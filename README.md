@@ -1,6 +1,47 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Mon Nov 30 20:42:53 CST 2026)
+## Latest Astro-ph Papers (Generated on Tue Dec  1 19:41:14 CST 2026)
+
+- **JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b**
+[https://arxiv.org/abs/2611.41912]
+  + Maria Steinrueck (5th author, 51 Pegasi b Fellow)
+  + Dominic Samra (7th author, Postdoctoral Scholar)
+  + Wolf Cukier (12th author, Graduate Student)
+  + Diana Powell (17th author, Assistant Professor)
+
+- **On The Survival Of Planet 9 Against Stellar Flybys**
+[https://arxiv.org/abs/2611.41595]
+  + David Martin (3th author, Graduate Student)
+
+- **Toward a Survey-Agnostic Representation for Strong Gravitational Lensing**
+[https://arxiv.org/abs/2611.40657]
+  + Aleksandra  Ciprijanovic (2th author, CASE Associate)
+
+- **Molecular clouds at the edge of the Galaxy III. The first Galactic quadrant**
+[https://arxiv.org/abs/2611.40629]
+  + Juliang Li? (25th author, Postdoctoral Scholar)
+
+- **SPT-3G and Euclid: SPT-CL J0111.8$-$5637.6 -- a massive SZ-selected galaxy cluster at $z=$ 2.92**
+[https://arxiv.org/abs/2611.38344]
+  + Lindsey Bleem? (1th author, Senior Associate)
+  + Alex Alarcon Gonzalez? (2th author, CASE Associate)
+  + Melanie Archipley? (7th author, Associate Fellow)
+  + Michael D. Gladders? (9th author, Professor)
+  + Dhayaa Anbajagane? (16th author, Graduate Student)
+  + Adam Anderson? (18th author, Senior Associate)
+  + Amy Bender? (33th author, Senior Associate)
+  + Bradford A. Benson? (34th author, Associate Professor)
+  + John Carlstrom? (51th author, Senior Member)
+  + Chihway Chang? (57th author, Senior Member)
+  + Paul Chichura? (59th author, Graduate Student)
+  + Thomas Crawford? (71th author, Senior Researcher)
+  + Karia Dibert? (81th author, Graduate Student)
+  + Kyra Fichman? (98th author, Graduate Student)
+
+- **Spectral-Distortion Anisotropies: Gauge-Covariant Formulation and Physical Interpretation**
+[https://arxiv.org/abs/2611.38173]
+  + Wayne Hu (1th author, Senior Member)
+  + David Zegeye (3th author, Graduate Student)
 
 - **DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas**
 [https://arxiv.org/abs/2611.37914]
@@ -102,17 +143,4 @@
   + Alexander Ji (12th author, Senior Member)
   + Guilherme Limberg (13th author, KICP Fellow)
   + Anirudh Chiti (21th author, Brinson Prize Fellow)
-
-- **The First Adolescent Super-Earth-Sized Multi-Planet System Around an M Dwarf: TOI-2079**
-[https://arxiv.org/abs/2611.27522]
-  + Rafael Luque? (42th author, Postdoctoral Scholar)
-
-- **Charge Exchange Illuminates Turbulent Cold-Hot Interfaces**
-[https://arxiv.org/abs/2611.26684]
-  + Zhijie Qu (5th author, Postdoctoral Scholar)
-
-- **PLATON 7: An ultra-fast exoplanet atmospheric retrieval code**
-[https://arxiv.org/abs/2611.26680]
-  + Michael Zhang (1th author, Inaugural E. Margaret Burbidge Prize Postdoctoral Fellow)
-  + Jacob L. Bean (7th author, Professor)
 
