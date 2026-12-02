@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Tue Dec  1 19:41:14 CST 2026)
+## Latest Astro-ph Papers (Generated on Tue Dec  1 20:42:54 CST 2026)
 
 - **JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b**
 [https://arxiv.org/abs/2611.41912]
