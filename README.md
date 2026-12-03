@@ -1,6 +1,22 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Tue Dec  1 20:42:54 CST 2026)
+## Latest Astro-ph Papers (Generated on Wed Dec  2 19:43:26 CST 2026)
+
+- **Asteroseismology and spectropolarimetry of 61 Virginis: Improved age constraint and evidence for weakened magnetic braking**
+[https://arxiv.org/abs/2612.01485]
+  + Derek Buzasi? (6th author, Senior Instructional Professor)
+
+- **Gandalf - Emulating the Galaxy Survey Transfer Function for Photometric Redshift Calibration**
+[https://arxiv.org/abs/2612.00497]
+  + Giulia Giannini (25th author, Associate Fellow)
+
+- **Bridging Galaxy Formation and Cosmology: Infusing Empirical Knowledge from Galaxy Properties into Priors on $3\times 2$-point Analyses**
+[https://arxiv.org/abs/2612.00370]
+  + Dhayaa Anbajagane (5th author, Graduate Student)
+
+- **Discovery of an Atira Class Venus Co-orbital Asteroid: 2026 LO4**
+[https://arxiv.org/abs/2612.00135]
+  + Kayla Owens (8th author, Graduate Student)
 
 - **JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b**
 [https://arxiv.org/abs/2611.41912]
@@ -53,7 +69,7 @@
 
 - **Insights into planetary formation pathways from the resonantstate databases. I. The resonant state of observed systems**
 [https://arxiv.org/abs/2611.37819]
-  + Daniel Fabrycky? (9th author, Professor)
+  + Daniel Fabrycky? (7th author, Professor)
 
 - **Euclid. High signal-to-noise angular power spectrum reconstruction with limited sky coverage**
 [https://arxiv.org/abs/2611.37637]
@@ -118,29 +134,4 @@
 - **A homogeneous mass campaign of transiting sub-Neptunes around FGK stars**
 [https://arxiv.org/abs/2611.32356]
   + Rafael Luque (2th author, Postdoctoral Scholar)
-
-- **The Sensitivity of Gamma-Ray Searches for Dark Matter Annihilation in Milky Way Dwarf Galaxies: the LSST Era and Beyond**
-[https://arxiv.org/abs/2611.31130]
-  + Alex Drlica-Wagner (5th author, Senior Member)
-
-- **A data-driven absolute amplitude calibration for the Radio Neutrino Observatory Greenland (RNO-G)**
-[https://arxiv.org/abs/2611.30977]
-  + Nathaniel Alden (4th author, Graduate Student)
-  + Cosmin Deaconu (21th author, Senior Researcher)
-  + Eric Oberla (58th author, Senior Researcher)
-  + Abigail Vieregg (79th author, David N. Schramm Director and Senior Member)
-  + Christoph Welling (83th author, KICP Fellow)
-  + Philipp Windischhofer (85th author, Associate Fellow)
-
-- **Binning is Sinning: Absolution for the Unbinned Supernova Hubble Diagram**
-[https://arxiv.org/abs/2611.29894]
-  + Richard Kessler (3th author, Senior Researcher)
-
-- **A Tributary of Tucana III? The Sutlej Stellar Stream in DELVE DR3**
-[https://arxiv.org/abs/2611.29794]
-  + Chin Yi Tan (6th author, Graduate Student)
-  + Alex Drlica-Wagner (10th author, Senior Member)
-  + Alexander Ji (12th author, Senior Member)
-  + Guilherme Limberg (13th author, KICP Fellow)
-  + Anirudh Chiti (21th author, Brinson Prize Fellow)
 
