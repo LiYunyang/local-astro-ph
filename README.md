@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Wed Dec  2 19:43:26 CST 2026)
+## Latest Astro-ph Papers (Generated on Wed Dec  2 20:44:22 CST 2026)
 
 - **Asteroseismology and spectropolarimetry of 61 Virginis: Improved age constraint and evidence for weakened magnetic braking**
 [https://arxiv.org/abs/2612.01485]
