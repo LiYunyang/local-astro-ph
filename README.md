@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Thu Dec  3 19:43:27 CST 2026)
+## Latest Astro-ph Papers (Generated on Thu Dec  3 20:36:05 CST 2026)
 
 - **Gaia Data Release 4: The multiplicity of massive and intermediate-mass stars**
 [https://arxiv.org/abs/2612.04293]
