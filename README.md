@@ -1,6 +1,71 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Thu Dec  3 20:36:05 CST 2026)
+## Latest Astro-ph Papers (Generated on Fri Dec  4 19:31:53 CST 2026)
+
+- **Gaia Data Release 4. Content and Properties**
+[https://arxiv.org/abs/2612.06191]
+  + Alberto Castellano Mora? (61th author, Associate Fellow)
+
+- **Spatially Resolved Dust Obscuration at $z=5$: Insights from Live Dust Modelling**
+[https://arxiv.org/abs/2612.06181]
+  + Francisco Rodriguez Montero (6th author, KICP Fellow)
+
+- **Gaia Data Release 4 : Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets**
+[https://arxiv.org/abs/2612.06171]
+  + Alberto Castellano Mora? (69th author, Associate Fellow)
+
+- **Gaia Data Release 4: Global patterns in the quasar proper motions**
+[https://arxiv.org/abs/2612.06165]
+  + Alberto Castellano Mora? (78th author, Associate Fellow)
+
+- **Beas: A Stellar Stream Discovered in Gaia DR4**
+[https://arxiv.org/abs/2612.06135]
+  + Chin Yi Tan (5th author, Graduate Student)
+
+- **A Blinded, Homogeneous Analysis of the TRGB in HST/ACS Imaging of SN Host Galaxies**
+[https://arxiv.org/abs/2612.05933]
+  + Wendy Freedman (3th author, Senior Member)
+  + Kayla Owens (6th author, Graduate Student)
+
+- **How Uncertain is $H_0$?: A blinded estimate from the Type Ia supernova distance ladder and consistency with the standard cosmological model**
+[https://arxiv.org/abs/2612.05932]
+  + Wendy Freedman (5th author, Senior Member)
+
+- **Vertical wind shear hints at magnetically damped circulation on the ultra-hot Jupiter KELT-20b**
+[https://arxiv.org/abs/2612.05441]
+  + Jacob L. Bean? (10th author, Professor)
+
+- **The DECam MAGIC Survey: The Spatial Distribution of Low-metallicity Stars in Dwarf Spheroidal Galaxies**
+[https://arxiv.org/abs/2612.04899]
+  + Anirudh Chiti? (2th author, Brinson Prize Fellow)
+  + Guilherme Limberg? (3th author, KICP Fellow)
+  + Alexander Ji? (9th author, Senior Member)
+  + Aashay Pai? (13th author, Graduate Student)
+  + Alex Drlica-Wagner? (21th author, Senior Member)
+
+- **Relativistic electron acceleration at the bow shock of Jupiter and beyond**
+[https://arxiv.org/abs/2612.04898]
+  + Damiano Caprioli (3th author, Associate Professor)
+
+- **You can teach an old limb darkening law new tricks: Development of a modified four-parameter intensity profile with guaranteed physical validity and efficient sampling**
+[https://arxiv.org/abs/2612.04659]
+  + Leslie Rogers (2th author, Associate Professor)
+
+- **Gaia Data Release 4: Dynamical and physical properties of small bodies from epoch astrometry**
+[https://arxiv.org/abs/2612.04628]
+  + Alberto Castellano Mora? (82th author, Associate Fellow)
+
+- **Gaia Data Release 4: Asteroid families as seen by Gaia**
+[https://arxiv.org/abs/2612.04578]
+  + Alberto Castellano Mora? (82th author, Associate Fellow)
+
+- **Among the few: Shock cooling and indications of central-engine power in the Type Ib supernova 2025few**
+[https://arxiv.org/abs/2612.04509]
+  + Huangyu Xiao? (38th author, Associate Fellow)
+
+- **Generic Constraints on Post-Inflationary Varying-Mass Solutions to Axion Isocurvature**
+[https://arxiv.org/abs/2612.04501]
+  + Huangyu Xiao (2th author, Associate Fellow)
 
 - **Gaia Data Release 4: The multiplicity of massive and intermediate-mass stars**
 [https://arxiv.org/abs/2612.04293]
@@ -159,21 +224,4 @@
 - **Missing Carbon on a sub-Neptune: The Carbon-poor, High-Metallicity Atmosphere of GJ 9827d**
 [https://arxiv.org/abs/2611.35110]
   + Michael Radica (31th author, Postdoctoral Scholar)
-
-- **No Cluster Left Behind I: Joint Mass Calibration for Dark Energy Survey and South Pole Telescope Clusters**
-[https://arxiv.org/abs/2611.33522]
-  + Lindsey Bleem? (6th author, Senior Associate)
-  + Marco Gatti? (8th author, KICP Fellow)
-
-- **NuSrcAgent: An AI Agent for High-Energy Neutrino Source Searches**
-[https://arxiv.org/abs/2611.33324]
-  + Bei Zhou (1th author, Associate Fellow)
-
-- **Constraining Intergalactic Dust with Supernova Color Evolution: Current Constraints from DES and Forecasts for LSST and Roman**
-[https://arxiv.org/abs/2611.33276]
-  + Richard Kessler (6th author, Senior Researcher)
-
-- **Low-latency gravitational wave alert infrastructure and new data products for multi-messenger astronomy during LIGO-Virgo-KAGRA's fourth observing run**
-[https://arxiv.org/abs/2611.33434]
-  + Colm Talbot (45th author, Associate Fellow)
 
