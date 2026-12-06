@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Fri Dec  4 20:33:56 CST 2026)
+## Latest Astro-ph Papers (Generated on Sat Dec  5 19:31:49 CST 2026)
 
 - **Gaia Data Release 4. Content and Properties**
 [https://arxiv.org/abs/2612.06191]
