@@ -1,6 +1,26 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Sun Dec  6 20:36:21 CST 2026)
+## Latest Astro-ph Papers (Generated on Mon Dec  7 19:31:27 CST 2026)
+
+- **Testing the Limits of Neutrino-Assisted Early Dark Energy**
+[https://arxiv.org/abs/2612.07982]
+  + Tanvi Karwal (2th author, KICP Fellow)
+
+- **Gaia Data Release 4: monitoring the Basic Angle**
+[https://arxiv.org/abs/2612.07907]
+  + Alberto Castellano Mora? (1th author, Associate Fellow)
+
+- **BOWIE-ALIGN: Comparing the atmospheric composition of seven hot Jupiters using retrievals on JWST NIRSpec/G395H spectra**
+[https://arxiv.org/abs/2612.07155]
+  + Diana Powell (19th author, Assistant Professor)
+
+- **BOWIE-ALIGN: Insights into Gas Giant Formation from the Colours of Aligned and Misaligned Hot Jupiters**
+[https://arxiv.org/abs/2612.07154]
+  + Diana Powell (18th author, Assistant Professor)
+
+- **Radio Echoes of Axion Stars**
+[https://arxiv.org/abs/2612.06397]
+  + Huangyu Xiao (2th author, Associate Fellow)
 
 - **Gaia Data Release 4. Content and Properties**
 [https://arxiv.org/abs/2612.06191]
@@ -175,53 +195,4 @@
 [https://arxiv.org/abs/2611.38173]
   + Wayne Hu (1th author, Senior Member)
   + David Zegeye (3th author, Graduate Student)
-
-- **DAJE-JWST Spectroscopy of the Lensed Little Red Dot A2744-QSO1: A Massive Black Hole Enshrouded in Dense Gas**
-[https://arxiv.org/abs/2611.37914]
-  + Daniel Gilman (9th author, Associate Fellow)
-
-- **Insights into planetary formation pathways from the resonantstate databases. II. Testing models against observed architectures**
-[https://arxiv.org/abs/2611.37822]
-  + Daniel Fabrycky? (12th author, Professor)
-
-- **Insights into planetary formation pathways from the resonantstate databases. I. The resonant state of observed systems**
-[https://arxiv.org/abs/2611.37819]
-  + Daniel Fabrycky? (7th author, Professor)
-
-- **Euclid. High signal-to-noise angular power spectrum reconstruction with limited sky coverage**
-[https://arxiv.org/abs/2611.37637]
-  + Marco Gatti? (6th author, KICP Fellow)
-  + Alberto Castellano Mora? (95th author, Associate Fellow)
-
-- **MAS SKY: On-sky demonstration of the MAS-CCD capabilities**
-[https://arxiv.org/abs/2611.36748]
-  + Agustin Lapi (1th author, Associate Fellow)
-  + Alex Drlica-Wagner (12th author, Senior Member)
-  + Juan  Estrada (13th author, Senior Associate)
-
-- **DECam Local Volume Exploration Magellanic Clouds (DELVE-MC) Survey Overview**
-[https://arxiv.org/abs/2611.36643]
-  + Alex Drlica-Wagner? (5th author, Senior Member)
-  + Guilherme Limberg? (13th author, KICP Fellow)
-  + Chin Yi Tan? (29th author, Graduate Student)
-
-- **DELVEing into the LMC and SMC extended stellar periphery: tidal forces and the Stream's stellar counterpart**
-[https://arxiv.org/abs/2611.36642]
-  + Alex Drlica-Wagner (4th author, Senior Member)
-
-- **The multi-wavelength evolution of the Luminous Red Nova AT2021aess**
-[https://arxiv.org/abs/2611.36057]
-  + Suyash Kumar? (24th author, Graduate Student)
-
-- **First Discovery of a Hot Subdwarf B Variable Star in a Young Open Cluster**
-[https://arxiv.org/abs/2611.35565]
-  + David Miller (3th author, Senior Member)
-
-- **A Featureless JWST NIRISS/SOSS Spectrum Reveals No Primary Atmosphere on the Hot Super-Earth TOI-1685b and Suggests Sequestration of Light Elements in the Interior**
-[https://arxiv.org/abs/2611.35331]
-  + Michael Radica (6th author, Postdoctoral Scholar)
-
-- **Missing Carbon on a sub-Neptune: The Carbon-poor, High-Metallicity Atmosphere of GJ 9827d**
-[https://arxiv.org/abs/2611.35110]
-  + Michael Radica (31th author, Postdoctoral Scholar)
 
