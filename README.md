@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Mon Dec  7 19:31:27 CST 2026)
+## Latest Astro-ph Papers (Generated on Mon Dec  7 20:35:11 CST 2026)
 
 - **Testing the Limits of Neutrino-Assisted Early Dark Energy**
 [https://arxiv.org/abs/2612.07982]
