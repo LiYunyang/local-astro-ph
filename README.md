@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Tue Dec  8 19:31:56 CST 2026)
+## Latest Astro-ph Papers (Generated on Tue Dec  8 20:36:26 CST 2026)
 
 - **Gaia BH15: an ancient, massive, proto-Milky Way black hole**
 [https://arxiv.org/abs/2612.11680]
