@@ -1,6 +1,52 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Mon Dec  7 20:35:11 CST 2026)
+## Latest Astro-ph Papers (Generated on Tue Dec  8 19:31:56 CST 2026)
+
+- **Gaia BH15: an ancient, massive, proto-Milky Way black hole**
+[https://arxiv.org/abs/2612.11680]
+  + Alexander Ji (5th author, Senior Member)
+
+- **TEMPLATES: A Highly Magnified Point-Like Source with Significant Flux Asymmetry at z=1.6**
+[https://arxiv.org/abs/2612.11361]
+  + Michael D. Gladders (9th author, Professor)
+
+- **Deep FAST HI Observations of Low-Column-Density Gas across the Disk-Circumgalactic Medium Transition of NGC 3198**
+[https://arxiv.org/abs/2612.11043]
+  + Zhijie Qu (4th author, Postdoctoral Scholar)
+
+- **Diving Deeper into the Mythical River Eridanus: Discovery of the Outer Halo Milky Way Satellite Eridanus VI in Euclid DR1**
+[https://arxiv.org/abs/2612.10813]
+  + Aashay Pai (1th author, Graduate Student)
+  + Chin Yi Tan (2th author, Graduate Student)
+  + Alex Drlica-Wagner (5th author, Senior Member)
+
+- **Introducing Diffsky: A Differentiable Model of the Galaxy-Halo Connection**
+[https://arxiv.org/abs/2612.09353]
+  + Andrew Hearin (2th author, Senior Associate)
+  + Georgios Zacharegkas (15th author, Associate Fellow)
+
+- **Seen and Heard: The intrinsic populations of Gaia and LIGO-Virgo-KAGRA black holes**
+[https://arxiv.org/abs/2612.09223]
+  + Amanda Farah (3th author, Graduate Student)
+  + Daniel E. Holz (10th author, Professor)
+
+- **Subgrid Invariant Simulation Inference of Lyman Continuum Escape Utilizing Nebular Diagnostics**
+[https://arxiv.org/abs/2612.09128]
+  + Harley Katz (3th author, Senior Member)
+  + Francisco Rodriguez Montero (7th author, KICP Fellow)
+
+- **Illuminating the PATH: Exploring Biases in the PATH Host Galaxy Association Framework**
+[https://arxiv.org/abs/2612.08498]
+  + Sunil Simha (25th author, Associate Fellow)
+
+- **New Backyard Worlds: Planet 9 Discoveries and Roman Space Telescope Substellar Object Colors**
+[https://arxiv.org/abs/2612.08216]
+  + David Martin (50th author, Graduate Student)
+
+- **Multiplexed readout of MAS CCD with pixel time independent of the number of amplifiers**
+[https://arxiv.org/abs/2612.08501]
+  + Agustin Lapi (3th author, Associate Fellow)
+  + Juan  Estrada (7th author, Senior Associate)
 
 - **Testing the Limits of Neutrino-Assisted Early Dark Energy**
 [https://arxiv.org/abs/2612.07982]
@@ -154,45 +200,4 @@
 - **Discovery of an Atira Class Venus Co-orbital Asteroid: 2026 LO4**
 [https://arxiv.org/abs/2612.00135]
   + Kayla Owens (8th author, Graduate Student)
-
-- **JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b**
-[https://arxiv.org/abs/2611.41912]
-  + Maria Steinrueck (5th author, 51 Pegasi b Fellow)
-  + Dominic Samra (7th author, Postdoctoral Scholar)
-  + Wolf Cukier (12th author, Graduate Student)
-  + Diana Powell (17th author, Assistant Professor)
-
-- **On The Survival Of Planet 9 Against Stellar Flybys**
-[https://arxiv.org/abs/2611.41595]
-  + David Martin (3th author, Graduate Student)
-
-- **Toward a Survey-Agnostic Representation for Strong Gravitational Lensing**
-[https://arxiv.org/abs/2611.40657]
-  + Aleksandra  Ciprijanovic (2th author, CASE Associate)
-
-- **Molecular clouds at the edge of the Galaxy III. The first Galactic quadrant**
-[https://arxiv.org/abs/2611.40629]
-  + Juliang Li? (25th author, Postdoctoral Scholar)
-
-- **SPT-3G and Euclid: SPT-CL J0111.8$-$5637.6 -- a massive SZ-selected galaxy cluster at $z=$ 2.92**
-[https://arxiv.org/abs/2611.38344]
-  + Lindsey Bleem? (1th author, Senior Associate)
-  + Alex Alarcon Gonzalez? (2th author, CASE Associate)
-  + Melanie Archipley? (7th author, Associate Fellow)
-  + Michael D. Gladders? (9th author, Professor)
-  + Dhayaa Anbajagane? (16th author, Graduate Student)
-  + Adam Anderson? (18th author, Senior Associate)
-  + Amy Bender? (33th author, Senior Associate)
-  + Bradford A. Benson? (34th author, Associate Professor)
-  + John Carlstrom? (51th author, Senior Member)
-  + Chihway Chang? (57th author, Senior Member)
-  + Paul Chichura? (59th author, Graduate Student)
-  + Thomas Crawford? (71th author, Senior Researcher)
-  + Karia Dibert? (81th author, Graduate Student)
-  + Kyra Fichman? (98th author, Graduate Student)
-
-- **Spectral-Distortion Anisotropies: Gauge-Covariant Formulation and Physical Interpretation**
-[https://arxiv.org/abs/2611.38173]
-  + Wayne Hu (1th author, Senior Member)
-  + David Zegeye (3th author, Graduate Student)
 
