@@ -1,6 +1,41 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Tue Dec  8 20:36:26 CST 2026)
+## Latest Astro-ph Papers (Generated on Wed Dec  9 19:36:10 CST 2026)
+
+- **A model-independent likelihood for the DES 3x2pt analysis**
+[https://arxiv.org/abs/2612.13654]
+  + Joann Jones (10th author, Graduate Student)
+
+- **Primeval very low-mass stars and brown dwarfs - IX. Two new transitional brown dwarfs of the Galactic halo**
+[https://arxiv.org/abs/2612.13405]
+  + LianTao Wang? (6th author, Senior Member)
+
+- **Euclid: Data Release 1 (DR1) -- Discovery of new stellar streams in the Milky Way halo**
+[https://arxiv.org/abs/2612.13301]
+  + Aashay Pai? (3th author, Graduate Student)
+  + Alex Drlica-Wagner? (5th author, Senior Member)
+  + Alberto Castellano Mora? (43th author, Associate Fellow)
+
+- **EVN imaging of the z = 5.56 blazar candidate PSO J1011-01**
+[https://arxiv.org/abs/2612.12359]
+  + Michael Zhang? (3th author, Inaugural E. Margaret Burbidge Prize Postdoctoral Fellow)
+
+- **Old But Fast: Rapidly Rotating M Dwarfs in Wide Binaries with a White Dwarf**
+[https://arxiv.org/abs/2612.12310]
+  + David Martin (2th author, Graduate Student)
+
+- **A Cross-Sample Consistency Test of Baryonic Feedback with Fast Radio Burst Dispersion Measures and the Kinematic Sunyaev-Zel'dovich Effect**
+[https://arxiv.org/abs/2612.12200]
+  + Dhayaa Anbajagane (5th author, Graduate Student)
+
+- **Decrypting The Physics of Strong-Line Metallicity Calibrations with MEGATRON: The Importance of ISM Conditions Driven by Cycles of Bursty Star Formation**
+[https://arxiv.org/abs/2612.11966]
+  + Harley Katz (3th author, Senior Member)
+
+- **Faithful Reconstruction of Spectral Line Features in Neural Codecs for Astronomical Foundation Models**
+[https://arxiv.org/abs/2612.12055]
+  + Aidan Simpson (3th author, Graduate Student)
+  + Alexander Ji (5th author, Senior Member)
 
 - **Gaia BH15: an ancient, massive, proto-Milky Way black hole**
 [https://arxiv.org/abs/2612.11680]
@@ -184,20 +219,4 @@
 - **Gaia Data Release 4: Time delays in lensed quasars**
 [https://arxiv.org/abs/2612.02659]
   + Alberto Castellano Mora? (71th author, Associate Fellow)
-
-- **Asteroseismology and spectropolarimetry of 61 Virginis: Improved age constraint and evidence for weakened magnetic braking**
-[https://arxiv.org/abs/2612.01485]
-  + Derek Buzasi? (6th author, Senior Instructional Professor)
-
-- **Gandalf - Emulating the Galaxy Survey Transfer Function for Photometric Redshift Calibration**
-[https://arxiv.org/abs/2612.00497]
-  + Giulia Giannini (25th author, Associate Fellow)
-
-- **Bridging Galaxy Formation and Cosmology: Infusing Empirical Knowledge from Galaxy Properties into Priors on $3\times 2$-point Analyses**
-[https://arxiv.org/abs/2612.00370]
-  + Dhayaa Anbajagane (5th author, Graduate Student)
-
-- **Discovery of an Atira Class Venus Co-orbital Asteroid: 2026 LO4**
-[https://arxiv.org/abs/2612.00135]
-  + Kayla Owens (8th author, Graduate Student)
 
