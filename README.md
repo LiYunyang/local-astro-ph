@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Wed Dec  9 19:36:10 CST 2026)
+## Latest Astro-ph Papers (Generated on Wed Dec  9 20:39:26 CST 2026)
 
 - **A model-independent likelihood for the DES 3x2pt analysis**
 [https://arxiv.org/abs/2612.13654]
