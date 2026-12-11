@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Thu Dec 10 19:35:42 CST 2026)
+## Latest Astro-ph Papers (Generated on Thu Dec 10 20:40:05 CST 2026)
 
 - **Virgo IV: A Diffuse Dwarf Galaxy Hidden in the Sagittarius Stream**
 [https://arxiv.org/abs/2612.15439]
