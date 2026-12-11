@@ -1,6 +1,18 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Wed Dec  9 20:39:26 CST 2026)
+## Latest Astro-ph Papers (Generated on Thu Dec 10 19:35:42 CST 2026)
+
+- **Virgo IV: A Diffuse Dwarf Galaxy Hidden in the Sagittarius Stream**
+[https://arxiv.org/abs/2612.15439]
+  + Anirudh Chiti? (3th author, Brinson Prize Fellow)
+
+- **Gaia Data Release 4: The parallax and 3D geometry of the Large Magellanic Cloud**
+[https://arxiv.org/abs/2612.14073]
+  + Alberto Castellano Mora? (76th author, Associate Fellow)
+
+- **Cosmic perturbations and baryon asymmetry from a rotating field**
+[https://arxiv.org/abs/2612.13821]
+  + Keisuke Harigaya (2th author, Senior Member)
 
 - **A model-independent likelihood for the DES 3x2pt analysis**
 [https://arxiv.org/abs/2612.13654]
@@ -167,56 +179,4 @@
 - **Generic Constraints on Post-Inflationary Varying-Mass Solutions to Axion Isocurvature**
 [https://arxiv.org/abs/2612.04501]
   + Huangyu Xiao (2th author, Associate Fellow)
-
-- **Gaia Data Release 4: The multiplicity of massive and intermediate-mass stars**
-[https://arxiv.org/abs/2612.04293]
-  + Alberto Castellano Mora? (69th author, Associate Fellow)
-
-- **Gaia Data Release 4: Dormant black holes discovered in binaries**
-[https://arxiv.org/abs/2612.04279]
-  + Alberto Castellano Mora? (18th author, Associate Fellow)
-
-- **Gaia Data Release 4: From the Magellanic Clouds to M31 and M33**
-[https://arxiv.org/abs/2612.04025]
-  + Alberto Castellano Mora? (71th author, Associate Fellow)
-
-- **Gaia Data Release 4: Source environment analysis**
-[https://arxiv.org/abs/2612.03779]
-  + Alberto Castellano Mora? (5th author, Associate Fellow)
-
-- **Gaia Data Release 4: Star clusters: Detection, dynamics, and stellar variability**
-[https://arxiv.org/abs/2612.03738]
-  + Alberto Castellano Mora? (74th author, Associate Fellow)
-
-- **Gaia Data Release 4 : Mass-luminosity relation**
-[https://arxiv.org/abs/2612.03650]
-  + Alberto Castellano Mora? (75th author, Associate Fellow)
-
-- **Gaia Data Release 4: High-accuracy dynamics of the nearest stars**
-[https://arxiv.org/abs/2612.03619]
-  + Alberto Castellano Mora? (66th author, Associate Fellow)
-
-- **Gaia Data Release 4: Classical pulsating stars, a gold mine for exploring the Milky Way in Space and Time**
-[https://arxiv.org/abs/2612.03531]
-  + Alberto Castellano Mora? (94th author, Associate Fellow)
-
-- **Gaia Data Release 4: The bottom of the main sequence**
-[https://arxiv.org/abs/2612.03434]
-  + Alberto Castellano Mora? (79th author, Associate Fellow)
-
-- **Gaia Data Release 4: The astrometric solution**
-[https://arxiv.org/abs/2612.03167]
-  + Alberto Castellano Mora? (86th author, Associate Fellow)
-
-- **Gaia Data Release 4: The Gaia ESA archive**
-[https://arxiv.org/abs/2612.02808]
-  + Alberto Castellano Mora? (7th author, Associate Fellow)
-
-- **Strongly lensed quasar science with the Keck All-sky Precision Adaptive-optics system**
-[https://arxiv.org/abs/2612.02706]
-  + Daniel Gilman (12th author, Associate Fellow)
-
-- **Gaia Data Release 4: Time delays in lensed quasars**
-[https://arxiv.org/abs/2612.02659]
-  + Alberto Castellano Mora? (71th author, Associate Fellow)
 
