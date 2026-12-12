@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Fri Dec 11 19:34:37 CST 2026)
+## Latest Astro-ph Papers (Generated on Fri Dec 11 20:39:15 CST 2026)
 
 - **How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks**
 [https://arxiv.org/abs/2612.17332]
