@@ -1,6 +1,42 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Thu Dec 10 20:40:05 CST 2026)
+## Latest Astro-ph Papers (Generated on Fri Dec 11 19:34:37 CST 2026)
+
+- **How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks**
+[https://arxiv.org/abs/2612.17332]
+  + Tommy Chi Ho Lau (3th author, Postdoctoral Scholar)
+
+- **Stellar streams as a way to classify the tiniest satellites of the Milky Way**
+[https://arxiv.org/abs/2612.17222]
+  + Andrey Kravtsov (2th author, Senior Member)
+
+- **Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal**
+[https://arxiv.org/abs/2612.16093]
+  + Jessica Zebrowski (4th author, KICP and Einstein Fellow)
+
+- **Gaia Data Release 4: The Exoplanet Candidate Catalogue**
+[https://arxiv.org/abs/2612.15775]
+  + Alberto Castellano Mora? (78th author, Associate Fellow)
+
+- **The Cosmic Ultraviolet Baryon Survey (CUBS) XI: Enriched multi-phase gas beyond the virial radius of a $\log M_\star/M_\odot \approx 8.4$ dwarf galaxy at $z=0.57$**
+[https://arxiv.org/abs/2612.15675]
+  + Hsiao-Wen Chen (4th author, Senior Member)
+  + Zhijie Qu (5th author, Postdoctoral Scholar)
+  + Suyash Kumar (13th author, Graduate Student)
+
+- **Tidal Rejuvenation: Recent High-Eccentricity Migration as the Origin of WASP-107 b's Inflated Radius Today**
+[https://arxiv.org/abs/2612.15650]
+  + Michael Radica (16th author, Postdoctoral Scholar)
+
+- **The Fermi 20 GeV Excess Does Not Trace Dark Matter Annihilation**
+[https://arxiv.org/abs/2612.15648]
+  + Joshua Foster (1th author, Associate Fellow)
+
+- **Data-driven Ionization-only Background Modeling and Mitigation in XENONnT**
+[https://arxiv.org/abs/2612.17304]
+  + David Martin? (10th author, Graduate Student)
+  + Luca Grandi? (54th author, Senior Member)
+  + Juliang Li? (82th author, Postdoctoral Scholar)
 
 - **Virgo IV: A Diffuse Dwarf Galaxy Hidden in the Sagittarius Stream**
 [https://arxiv.org/abs/2612.15439]
@@ -113,70 +149,5 @@
 
 - **Radio Echoes of Axion Stars**
 [https://arxiv.org/abs/2612.06397]
-  + Huangyu Xiao (2th author, Associate Fellow)
-
-- **Gaia Data Release 4. Content and Properties**
-[https://arxiv.org/abs/2612.06191]
-  + Alberto Castellano Mora? (61th author, Associate Fellow)
-
-- **Spatially Resolved Dust Obscuration at $z=5$: Insights from Live Dust Modelling**
-[https://arxiv.org/abs/2612.06181]
-  + Francisco Rodriguez Montero (6th author, KICP Fellow)
-
-- **Gaia Data Release 4 : Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets**
-[https://arxiv.org/abs/2612.06171]
-  + Alberto Castellano Mora? (69th author, Associate Fellow)
-
-- **Gaia Data Release 4: Global patterns in the quasar proper motions**
-[https://arxiv.org/abs/2612.06165]
-  + Alberto Castellano Mora? (78th author, Associate Fellow)
-
-- **Beas: A Stellar Stream Discovered in Gaia DR4**
-[https://arxiv.org/abs/2612.06135]
-  + Chin Yi Tan (5th author, Graduate Student)
-
-- **A Blinded, Homogeneous Analysis of the TRGB in HST/ACS Imaging of SN Host Galaxies**
-[https://arxiv.org/abs/2612.05933]
-  + Wendy Freedman (3th author, Senior Member)
-  + Kayla Owens (6th author, Graduate Student)
-
-- **How Uncertain is $H_0$?: A blinded estimate from the Type Ia supernova distance ladder and consistency with the standard cosmological model**
-[https://arxiv.org/abs/2612.05932]
-  + Wendy Freedman (5th author, Senior Member)
-
-- **Vertical wind shear hints at magnetically damped circulation on the ultra-hot Jupiter KELT-20b**
-[https://arxiv.org/abs/2612.05441]
-  + Jacob L. Bean? (10th author, Professor)
-
-- **The DECam MAGIC Survey: The Spatial Distribution of Low-metallicity Stars in Dwarf Spheroidal Galaxies**
-[https://arxiv.org/abs/2612.04899]
-  + Anirudh Chiti? (2th author, Brinson Prize Fellow)
-  + Guilherme Limberg? (3th author, KICP Fellow)
-  + Alexander Ji? (9th author, Senior Member)
-  + Aashay Pai? (13th author, Graduate Student)
-  + Alex Drlica-Wagner? (21th author, Senior Member)
-
-- **Relativistic electron acceleration at the bow shock of Jupiter and beyond**
-[https://arxiv.org/abs/2612.04898]
-  + Damiano Caprioli (3th author, Associate Professor)
-
-- **You can teach an old limb darkening law new tricks: Development of a modified four-parameter intensity profile with guaranteed physical validity and efficient sampling**
-[https://arxiv.org/abs/2612.04659]
-  + Leslie Rogers (2th author, Associate Professor)
-
-- **Gaia Data Release 4: Dynamical and physical properties of small bodies from epoch astrometry**
-[https://arxiv.org/abs/2612.04628]
-  + Alberto Castellano Mora? (82th author, Associate Fellow)
-
-- **Gaia Data Release 4: Asteroid families as seen by Gaia**
-[https://arxiv.org/abs/2612.04578]
-  + Alberto Castellano Mora? (82th author, Associate Fellow)
-
-- **Among the few: Shock cooling and indications of central-engine power in the Type Ib supernova 2025few**
-[https://arxiv.org/abs/2612.04509]
-  + Huangyu Xiao? (38th author, Associate Fellow)
-
-- **Generic Constraints on Post-Inflationary Varying-Mass Solutions to Axion Isocurvature**
-[https://arxiv.org/abs/2612.04501]
   + Huangyu Xiao (2th author, Associate Fellow)
 
