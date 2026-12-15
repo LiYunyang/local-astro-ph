@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Mon Dec 14 19:34:44 CST 2026)
+## Latest Astro-ph Papers (Generated on Mon Dec 14 20:39:29 CST 2026)
 
 - **Support for structure near $20\,M_\odot$ and $60\,M_\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses**
 [https://arxiv.org/abs/2612.19004]
