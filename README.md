@@ -1,6 +1,10 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Mon Dec 14 20:39:29 CST 2026)
+## Latest Astro-ph Papers (Generated on Tue Dec 15 19:31:53 CST 2026)
+
+- **Why all of us should care about who leaves astronomy**
+[https://arxiv.org/abs/2612.19574]
+  + Ava Polzin (1th author, Graduate Student)
 
 - **Support for structure near $20\,M_\odot$ and $60\,M_\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses**
 [https://arxiv.org/abs/2612.19004]
@@ -123,50 +127,4 @@
 [https://arxiv.org/abs/2612.12055]
   + Aidan Simpson (3th author, Graduate Student)
   + Alexander Ji (5th author, Senior Member)
-
-- **Gaia BH15: an ancient, massive, proto-Milky Way black hole**
-[https://arxiv.org/abs/2612.11680]
-  + Alexander Ji (5th author, Senior Member)
-
-- **TEMPLATES: A Highly Magnified Point-Like Source with Significant Flux Asymmetry at z=1.6**
-[https://arxiv.org/abs/2612.11361]
-  + Michael D. Gladders (9th author, Professor)
-
-- **Deep FAST HI Observations of Low-Column-Density Gas across the Disk-Circumgalactic Medium Transition of NGC 3198**
-[https://arxiv.org/abs/2612.11043]
-  + Zhijie Qu (4th author, Postdoctoral Scholar)
-
-- **Diving Deeper into the Mythical River Eridanus: Discovery of the Outer Halo Milky Way Satellite Eridanus VI in Euclid DR1**
-[https://arxiv.org/abs/2612.10813]
-  + Aashay Pai (1th author, Graduate Student)
-  + Chin Yi Tan (2th author, Graduate Student)
-  + Alex Drlica-Wagner (5th author, Senior Member)
-
-- **Introducing Diffsky: A Differentiable Model of the Galaxy-Halo Connection**
-[https://arxiv.org/abs/2612.09353]
-  + Andrew Hearin (2th author, Senior Associate)
-  + Georgios Zacharegkas (15th author, Associate Fellow)
-
-- **Seen and Heard: The intrinsic populations of Gaia and LIGO-Virgo-KAGRA black holes**
-[https://arxiv.org/abs/2612.09223]
-  + Amanda Farah (3th author, Graduate Student)
-  + Daniel E. Holz (10th author, Professor)
-
-- **Subgrid Invariant Simulation Inference of Lyman Continuum Escape Utilizing Nebular Diagnostics**
-[https://arxiv.org/abs/2612.09128]
-  + Harley Katz (3th author, Senior Member)
-  + Francisco Rodriguez Montero (7th author, KICP Fellow)
-
-- **Illuminating the PATH: Exploring Biases in the PATH Host Galaxy Association Framework**
-[https://arxiv.org/abs/2612.08498]
-  + Sunil Simha (25th author, Associate Fellow)
-
-- **New Backyard Worlds: Planet 9 Discoveries and Roman Space Telescope Substellar Object Colors**
-[https://arxiv.org/abs/2612.08216]
-  + David Martin (50th author, Graduate Student)
-
-- **Multiplexed readout of MAS CCD with pixel time independent of the number of amplifiers**
-[https://arxiv.org/abs/2612.08501]
-  + Agustin Lapi (3th author, Associate Fellow)
-  + Juan  Estrada (7th author, Senior Associate)
 
