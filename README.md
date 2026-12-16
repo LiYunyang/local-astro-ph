@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Tue Dec 15 19:31:53 CST 2026)
+## Latest Astro-ph Papers (Generated on Tue Dec 15 20:33:36 CST 2026)
 
 - **Why all of us should care about who leaves astronomy**
 [https://arxiv.org/abs/2612.19574]
