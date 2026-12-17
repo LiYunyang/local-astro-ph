@@ -1,6 +1,20 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Tue Dec 15 20:33:36 CST 2026)
+## Latest Astro-ph Papers (Generated on Wed Dec 16 19:31:27 CST 2026)
+
+- **Shine Bright Like a Sub-Neptune: Explaining GJ 1214 b's High Bond Albedo with Coupled Aerosol Microphysics and the Reflected Light Phase Integral**
+[https://arxiv.org/abs/2612.24871]
+  + Vighnesh Nagpal (1th author, Graduate Student)
+  + Maria Steinrueck (2th author, 51 Pegasi b Fellow)
+  + Diana Powell (3th author, Assistant Professor)
+
+- **Updated estimate of the Milky Way virial mass from dwarf galaxy satellite kinematics**
+[https://arxiv.org/abs/2612.23194]
+  + Andrey Kravtsov (1th author, Senior Member)
+
+- **A necessary and sufficient criterion for live-point independence in MCMC-based nested sampling**
+[https://arxiv.org/abs/2612.23250]
+  + Colm Talbot (1th author, Associate Fellow)
 
 - **Why all of us should care about who leaves astronomy**
 [https://arxiv.org/abs/2612.19574]
@@ -92,39 +106,4 @@
 - **Cosmic perturbations and baryon asymmetry from a rotating field**
 [https://arxiv.org/abs/2612.13821]
   + Keisuke Harigaya (2th author, Senior Member)
-
-- **A model-independent likelihood for the DES 3x2pt analysis**
-[https://arxiv.org/abs/2612.13654]
-  + Joann Jones (10th author, Graduate Student)
-
-- **Primeval very low-mass stars and brown dwarfs - IX. Two new transitional brown dwarfs of the Galactic halo**
-[https://arxiv.org/abs/2612.13405]
-  + LianTao Wang? (6th author, Senior Member)
-
-- **Euclid: Data Release 1 (DR1) -- Discovery of new stellar streams in the Milky Way halo**
-[https://arxiv.org/abs/2612.13301]
-  + Aashay Pai? (3th author, Graduate Student)
-  + Alex Drlica-Wagner? (5th author, Senior Member)
-  + Alberto Castellano Mora? (43th author, Associate Fellow)
-
-- **EVN imaging of the z = 5.56 blazar candidate PSO J1011-01**
-[https://arxiv.org/abs/2612.12359]
-  + Michael Zhang? (3th author, Inaugural E. Margaret Burbidge Prize Postdoctoral Fellow)
-
-- **Old But Fast: Rapidly Rotating M Dwarfs in Wide Binaries with a White Dwarf**
-[https://arxiv.org/abs/2612.12310]
-  + David Martin (2th author, Graduate Student)
-
-- **A Cross-Sample Consistency Test of Baryonic Feedback with Fast Radio Burst Dispersion Measures and the Kinematic Sunyaev-Zel'dovich Effect**
-[https://arxiv.org/abs/2612.12200]
-  + Dhayaa Anbajagane (5th author, Graduate Student)
-
-- **Decrypting The Physics of Strong-Line Metallicity Calibrations with MEGATRON: The Importance of ISM Conditions Driven by Cycles of Bursty Star Formation**
-[https://arxiv.org/abs/2612.11966]
-  + Harley Katz (3th author, Senior Member)
-
-- **Faithful Reconstruction of Spectral Line Features in Neural Codecs for Astronomical Foundation Models**
-[https://arxiv.org/abs/2612.12055]
-  + Aidan Simpson (3th author, Graduate Student)
-  + Alexander Ji (5th author, Senior Member)
 
