@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Wed Dec 16 19:31:27 CST 2026)
+## Latest Astro-ph Papers (Generated on Wed Dec 16 20:33:29 CST 2026)
 
 - **Shine Bright Like a Sub-Neptune: Explaining GJ 1214 b's High Bond Albedo with Coupled Aerosol Microphysics and the Reflected Light Phase Integral**
 [https://arxiv.org/abs/2612.24871]
