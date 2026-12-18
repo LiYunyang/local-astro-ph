@@ -1,6 +1,30 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Wed Dec 16 20:33:29 CST 2026)
+## Latest Astro-ph Papers (Generated on Thu Dec 17 19:32:12 CST 2026)
+
+- **NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm**
+[https://arxiv.org/abs/2612.27087]
+  + Alex Drlica-Wagner (7th author, Senior Member)
+  + Chin Yi Tan (16th author, Graduate Student)
+
+- **A Steep Positive Metallicity Gradient and Central Metal-bearing Outflows in the z=6.2 Starburst Galaxy J0217-0208**
+[https://arxiv.org/abs/2612.26597]
+  + Harley Katz (9th author, Senior Member)
+
+- **Support for sub-Neptune Cool Dayside Temperatures: The Null Detection of an Eclipse of GJ 3470b with JWST**
+[https://arxiv.org/abs/2612.25669]
+  + Michael Radica (17th author, Postdoctoral Scholar)
+
+- **Euclid Data Release 1 (DR1) -- Stellar radial velocities: a precision test of the NISP wavelength solution and a search for hypervelocity stars**
+[https://arxiv.org/abs/2612.25485]
+  + Alberto Castellano Mora? (98th author, Associate Fellow)
+
+- **Interpreting Kepler-12b's Asymmetric NIRSpec/PRISM Transmission Spectrum with 2-D Microphysical Cloud Modeling**
+[https://arxiv.org/abs/2612.25445]
+  + Maria Steinrueck (2th author, 51 Pegasi b Fellow)
+  + Wolf Cukier (3th author, Graduate Student)
+  + Dominic Samra (4th author, Postdoctoral Scholar)
+  + Diana Powell (13th author, Assistant Professor)
 
 - **Shine Bright Like a Sub-Neptune: Explaining GJ 1214 b's High Bond Albedo with Coupled Aerosol Microphysics and the Reflected Light Phase Integral**
 [https://arxiv.org/abs/2612.24871]
@@ -94,16 +118,4 @@
   + David Martin? (10th author, Graduate Student)
   + Luca Grandi? (54th author, Senior Member)
   + Juliang Li? (82th author, Postdoctoral Scholar)
-
-- **Virgo IV: A Diffuse Dwarf Galaxy Hidden in the Sagittarius Stream**
-[https://arxiv.org/abs/2612.15439]
-  + Anirudh Chiti? (3th author, Brinson Prize Fellow)
-
-- **Gaia Data Release 4: The parallax and 3D geometry of the Large Magellanic Cloud**
-[https://arxiv.org/abs/2612.14073]
-  + Alberto Castellano Mora? (76th author, Associate Fellow)
-
-- **Cosmic perturbations and baryon asymmetry from a rotating field**
-[https://arxiv.org/abs/2612.13821]
-  + Keisuke Harigaya (2th author, Senior Member)
 
