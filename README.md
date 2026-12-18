@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Thu Dec 17 19:32:12 CST 2026)
+## Latest Astro-ph Papers (Generated on Thu Dec 17 20:33:47 CST 2026)
 
 - **NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm**
 [https://arxiv.org/abs/2612.27087]
