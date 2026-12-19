@@ -1,6 +1,37 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Thu Dec 17 20:33:47 CST 2026)
+## Latest Astro-ph Papers (Generated on Fri Dec 18 19:31:52 CST 2026)
+
+- **Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints**
+[https://arxiv.org/abs/2612.29400]
+  + Wayne Hu (3th author, Senior Member)
+
+- **A recently disrupted globular cluster in the inner Galaxy revealed by an overdensity of nitrogen-rich stars in Gaia DR4**
+[https://arxiv.org/abs/2612.28773]
+  + Alexander Ji (5th author, Senior Member)
+  + Hillary Andales (8th author, Graduate Student)
+
+- **CosmoTherm: a numerical framework for cosmological thermalization and CMB spectral distortions**
+[https://arxiv.org/abs/2612.28539]
+  + Wayne Hu (8th author, Senior Member)
+  + David Zegeye (15th author, Graduate Student)
+
+- **Dual AGN Candidate in the Host of the Wide-Separation Lensed Quasar SDSS J1326+4806**
+[https://arxiv.org/abs/2612.28514]
+  + Michael D. Gladders (3th author, Professor)
+  + Erik Solhaug (4th author, Graduate Student)
+
+- **HAT-P-11b with NIRSpec/G395H: A Warm Neptune with CO2, Aerosols, and No Evidence for Sulphur Photochemistry**
+[https://arxiv.org/abs/2612.27513]
+  + Michael Radica (6th author, Postdoctoral Scholar)
+
+- **CMB lensing by cosmic voids derived from the distribution of rich clusters**
+[https://arxiv.org/abs/2612.27365]
+  + Gabriela Marques (6th author, Associate Fellow)
+
+- **Dark Matter from a Second-Order Phase Transition**
+[https://arxiv.org/abs/2612.27342]
+  + Edward Kolb (1th author, Senior Member)
 
 - **NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm**
 [https://arxiv.org/abs/2612.27087]
@@ -82,40 +113,4 @@
 - **Cosmological gravitational particle production in supergravity**
 [https://arxiv.org/abs/2612.17657]
   + Edward Kolb (1th author, Senior Member)
-
-- **How Pressure Bump Morphology Dictates Planet Formation Efficiency in Protoplanetary Disks**
-[https://arxiv.org/abs/2612.17332]
-  + Tommy Chi Ho Lau (3th author, Postdoctoral Scholar)
-
-- **Stellar streams as a way to classify the tiniest satellites of the Milky Way**
-[https://arxiv.org/abs/2612.17222]
-  + Andrey Kravtsov (2th author, Senior Member)
-
-- **Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal**
-[https://arxiv.org/abs/2612.16093]
-  + Jessica Zebrowski (4th author, KICP and Einstein Fellow)
-
-- **Gaia Data Release 4: The Exoplanet Candidate Catalogue**
-[https://arxiv.org/abs/2612.15775]
-  + Alberto Castellano Mora? (78th author, Associate Fellow)
-
-- **The Cosmic Ultraviolet Baryon Survey (CUBS) XI: Enriched multi-phase gas beyond the virial radius of a $\log M_\star/M_\odot \approx 8.4$ dwarf galaxy at $z=0.57$**
-[https://arxiv.org/abs/2612.15675]
-  + Hsiao-Wen Chen (4th author, Senior Member)
-  + Zhijie Qu (5th author, Postdoctoral Scholar)
-  + Suyash Kumar (13th author, Graduate Student)
-
-- **Tidal Rejuvenation: Recent High-Eccentricity Migration as the Origin of WASP-107 b's Inflated Radius Today**
-[https://arxiv.org/abs/2612.15650]
-  + Michael Radica (16th author, Postdoctoral Scholar)
-
-- **The Fermi 20 GeV Excess Does Not Trace Dark Matter Annihilation**
-[https://arxiv.org/abs/2612.15648]
-  + Joshua Foster (1th author, Associate Fellow)
-
-- **Data-driven Ionization-only Background Modeling and Mitigation in XENONnT**
-[https://arxiv.org/abs/2612.17304]
-  + David Martin? (10th author, Graduate Student)
-  + Luca Grandi? (54th author, Senior Member)
-  + Juliang Li? (82th author, Postdoctoral Scholar)
 
