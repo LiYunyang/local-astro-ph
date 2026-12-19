@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Fri Dec 18 19:31:52 CST 2026)
+## Latest Astro-ph Papers (Generated on Fri Dec 18 20:33:36 CST 2026)
 
 - **Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints**
 [https://arxiv.org/abs/2612.29400]
