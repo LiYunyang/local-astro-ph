@@ -1,6 +1,16 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Sun Dec 20 20:34:44 CST 2026)
+## Latest Astro-ph Papers (Generated on Mon Dec 21 19:31:57 CST 2026)
+
+- **Two Clocks at the Shock: What is the Bottleneck for Cosmic-Ray Acceleration at Supernova Remnants?**
+[https://arxiv.org/abs/2612.29556]
+  + Emily Simon (1th author, Graduate Student)
+  + Damiano Caprioli (2th author, Associate Professor)
+  + Benedikt Schroer (6th author, Postdoctoral Scholar)
+
+- **Determination of Bubble Wall Velocity from Entropy Production**
+[https://arxiv.org/abs/2612.31337]
+  + Marcela Carena (1th author, Senior Member)
 
 - **Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints**
 [https://arxiv.org/abs/2612.29400]
@@ -74,43 +84,4 @@
 - **Why all of us should care about who leaves astronomy**
 [https://arxiv.org/abs/2612.19574]
   + Ava Polzin (1th author, Graduate Student)
-
-- **Support for structure near $20\,M_\odot$ and $60\,M_\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses**
-[https://arxiv.org/abs/2612.19004]
-  + Amanda Farah (5th author, Graduate Student)
-
-- **Global Structure of the Compact Binary Population: The Twin and Mixed Sequences**
-[https://arxiv.org/abs/2612.18858]
-  + Thomas Callister? (1th author, KICP and Schmidt Fellow)
-
-- **Observation of PeV-scale cosmic rays with the EUSO-SPB2 Cherenkov Telescope**
-[https://arxiv.org/abs/2612.18775]
-  + George Filippatos? (31th author, Associate Fellow)
-  + Duncan Fuehne? (37th author, Graduate Student)
-
-- **The Spitzer Hot Jupiter Phase Curve Population in the Context of a Large GCM Grid**
-[https://arxiv.org/abs/2612.18427]
-  + Jacob L. Bean (7th author, Professor)
-
-- **The High-Latitude Wide-Area Imaging Survey of the Nancy Grace Roman Space Telescope**
-[https://arxiv.org/abs/2612.17930]
-  + Dhayaa Anbajagane (2th author, Graduate Student)
-  + Chihway Chang (12th author, Senior Member)
-  + Chun-Hao To (68th author, Associate Fellow)
-
-- **A Multi-Component Calibration Framework for the Long-Term Stability of MAROON-X**
-[https://arxiv.org/abs/2612.17708]
-  + Ritvik Basant (1th author, Graduate Student)
-  + Jacob L. Bean (3th author, Professor)
-  + Tanya Das (4th author, Postdoctoral Scholar)
-  + Rafael Luque (9th author, Postdoctoral Scholar)
-  + Lily Zhao (10th author, Sagan Fellow)
-
-- **Put priors on what you want to measure: strongly- versus weakly-parametrized models in gravitational-wave population analyses**
-[https://arxiv.org/abs/2612.18010]
-  + Amanda Farah (3th author, Graduate Student)
-
-- **Cosmological gravitational particle production in supergravity**
-[https://arxiv.org/abs/2612.17657]
-  + Edward Kolb (1th author, Senior Member)
 
