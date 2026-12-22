@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Mon Dec 21 19:31:57 CST 2026)
+## Latest Astro-ph Papers (Generated on Mon Dec 21 20:34:08 CST 2026)
 
 - **Two Clocks at the Shock: What is the Bottleneck for Cosmic-Ray Acceleration at Supernova Remnants?**
 [https://arxiv.org/abs/2612.29556]
