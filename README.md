@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Tue Dec 22 19:31:44 CST 2026)
+## Latest Astro-ph Papers (Generated on Tue Dec 22 20:33:51 CST 2026)
 
 - **Hercules II, Pegasus VIII, and Achelous: Two Ultra-Faint Dwarf Galaxies and a Stellar Stream Revealed by Gaia DR4**
 [https://arxiv.org/abs/2612.35461]
