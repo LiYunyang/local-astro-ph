@@ -1,6 +1,42 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Mon Dec 21 20:34:08 CST 2026)
+## Latest Astro-ph Papers (Generated on Tue Dec 22 19:31:44 CST 2026)
+
+- **Hercules II, Pegasus VIII, and Achelous: Two Ultra-Faint Dwarf Galaxies and a Stellar Stream Revealed by Gaia DR4**
+[https://arxiv.org/abs/2612.35461]
+  + Alexander Ji (8th author, Senior Member)
+
+- **Atmospheric Escape and Replenishment in Planetary Systems: The State of the Art in Theory and Observations**
+[https://arxiv.org/abs/2612.34943]
+  + Michael Zhang (17th author, Inaugural E. Margaret Burbidge Prize Postdoctoral Fellow)
+
+- **Precision Measurements of the Firn Refractive Index Profile at Radio Frequencies near Summit Station, Greenland**
+[https://arxiv.org/abs/2612.34360]
+  + Shrihan Agarwal? (1th author, Graduate Student)
+  + Nathaniel Alden? (3th author, Graduate Student)
+  + Cosmin Deaconu? (20th author, Senior Researcher)
+  + Eric Oberla? (58th author, Senior Researcher)
+  + Abigail Vieregg? (79th author, David N. Schramm Director and Senior Member)
+  + Christoph Welling? (83th author, KICP Fellow)
+  + Philipp Windischhofer? (85th author, Associate Fellow)
+
+- **The Frontier-E Simulation: Exascale Hydrodynamics for Cosmological Surveys**
+[https://arxiv.org/abs/2612.34287]
+  + Salman Habib (5th author, Senior Associate)
+  + Katrin Heitmann (6th author, Senior Associate)
+
+- **The First Science Flight of the GAPS Antarctic Balloon Experiment**
+[https://arxiv.org/abs/2612.33649]
+  + Brandon Roach (46th author, KICP Fellow)
+  + Nathan Saffold (48th author, Associate Fellow)
+
+- **Quasi-periodic narrow bright subpulses from a Long-Period Transient J163430+445010**
+[https://arxiv.org/abs/2612.33101]
+  + Yunyang Li? (20th author, KICP Fellow)
+
+- **Schrödinger's Alarming Phenomenon**
+[https://arxiv.org/abs/2612.31588]
+  + Edward Kolb (1th author, Senior Member)
 
 - **Two Clocks at the Shock: What is the Bottleneck for Cosmic-Ray Acceleration at Supernova Remnants?**
 [https://arxiv.org/abs/2612.29556]
@@ -80,8 +116,4 @@
 - **A necessary and sufficient criterion for live-point independence in MCMC-based nested sampling**
 [https://arxiv.org/abs/2612.23250]
   + Colm Talbot (1th author, Associate Fellow)
-
-- **Why all of us should care about who leaves astronomy**
-[https://arxiv.org/abs/2612.19574]
-  + Ava Polzin (1th author, Graduate Student)
 
