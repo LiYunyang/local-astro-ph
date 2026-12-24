@@ -1,6 +1,23 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Tue Dec 22 20:33:51 CST 2026)
+## Latest Astro-ph Papers (Generated on Wed Dec 23 19:31:39 CST 2026)
+
+- **An ultramassive black hole 7.1 Gyr ago in the first Einstein spiral gravitational lens**
+[https://arxiv.org/abs/2612.37694]
+  + Anowar Shajib (1th author, KICP and Einstein Fellow)
+
+- **A kink in the Orphan-Chenab stream constrains the past orbit of the LMC**
+[https://arxiv.org/abs/2612.37648]
+  + Alexander Ji (7th author, Senior Member)
+  + Guilherme Limberg (10th author, KICP Fellow)
+
+- **Direct classification of stellar evolutionary stages from fundamental stellar parameters**
+[https://arxiv.org/abs/2612.35668]
+  + Rafael Luque? (3th author, Postdoctoral Scholar)
+
+- **Fast Machine Learning for Science: A Roadmap**
+[https://arxiv.org/abs/2612.37467]
+  + David Miller (14th author, Senior Member)
 
 - **Hercules II, Pegasus VIII, and Achelous: Two Ultra-Faint Dwarf Galaxies and a Stellar Stream Revealed by Gaia DR4**
 [https://arxiv.org/abs/2612.35461]
@@ -102,18 +119,4 @@
   + Wolf Cukier (3th author, Graduate Student)
   + Dominic Samra (4th author, Postdoctoral Scholar)
   + Diana Powell (13th author, Assistant Professor)
-
-- **Shine Bright Like a Sub-Neptune: Explaining GJ 1214 b's High Bond Albedo with Coupled Aerosol Microphysics and the Reflected Light Phase Integral**
-[https://arxiv.org/abs/2612.24871]
-  + Vighnesh Nagpal (1th author, Graduate Student)
-  + Maria Steinrueck (2th author, 51 Pegasi b Fellow)
-  + Diana Powell (3th author, Assistant Professor)
-
-- **Updated estimate of the Milky Way virial mass from dwarf galaxy satellite kinematics**
-[https://arxiv.org/abs/2612.23194]
-  + Andrey Kravtsov (1th author, Senior Member)
-
-- **A necessary and sufficient criterion for live-point independence in MCMC-based nested sampling**
-[https://arxiv.org/abs/2612.23250]
-  + Colm Talbot (1th author, Associate Fellow)
 
