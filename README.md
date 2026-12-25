@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Thu Dec 24 19:32:15 CST 2026)
+## Latest Astro-ph Papers (Generated on Thu Dec 24 20:34:10 CST 2026)
 
 - **Updated StarHorse results for Gaia DR3 stars: Sharper maps of the inner Milky Way and beyond**
 [https://arxiv.org/abs/2612.38859]
