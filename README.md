@@ -1,6 +1,10 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Wed Dec 23 20:34:02 CST 2026)
+## Latest Astro-ph Papers (Generated on Thu Dec 24 19:32:15 CST 2026)
+
+- **Updated StarHorse results for Gaia DR3 stars: Sharper maps of the inner Milky Way and beyond**
+[https://arxiv.org/abs/2612.38859]
+  + Guilherme Limberg (6th author, KICP Fellow)
 
 - **An ultramassive black hole 7.1 Gyr ago in the first Einstein spiral gravitational lens**
 [https://arxiv.org/abs/2612.37694]
@@ -15,7 +19,7 @@
 [https://arxiv.org/abs/2612.35668]
   + Rafael Luque? (3th author, Postdoctoral Scholar)
 
-- **Fast Machine Learning for Science: A Roadmap**
+- **Fast Machine Learning for Science: A Community Vision**
 [https://arxiv.org/abs/2612.37467]
   + David Miller (14th author, Senior Member)
 
@@ -95,28 +99,4 @@
 - **Dark Matter from a Second-Order Phase Transition**
 [https://arxiv.org/abs/2612.27342]
   + Edward Kolb (1th author, Senior Member)
-
-- **NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm**
-[https://arxiv.org/abs/2612.27087]
-  + Alex Drlica-Wagner (7th author, Senior Member)
-  + Chin Yi Tan (16th author, Graduate Student)
-
-- **A Steep Positive Metallicity Gradient and Central Metal-bearing Outflows in the z=6.2 Starburst Galaxy J0217-0208**
-[https://arxiv.org/abs/2612.26597]
-  + Harley Katz (9th author, Senior Member)
-
-- **Support for sub-Neptune Cool Dayside Temperatures: The Null Detection of an Eclipse of GJ 3470b with JWST**
-[https://arxiv.org/abs/2612.25669]
-  + Michael Radica (17th author, Postdoctoral Scholar)
-
-- **Euclid Data Release 1 (DR1) -- Stellar radial velocities: a precision test of the NISP wavelength solution and a search for hypervelocity stars**
-[https://arxiv.org/abs/2612.25485]
-  + Alberto Castellano Mora? (98th author, Associate Fellow)
-
-- **Interpreting Kepler-12b's Asymmetric NIRSpec/PRISM Transmission Spectrum with 2-D Microphysical Cloud Modeling**
-[https://arxiv.org/abs/2612.25445]
-  + Maria Steinrueck (2th author, 51 Pegasi b Fellow)
-  + Wolf Cukier (3th author, Graduate Student)
-  + Dominic Samra (4th author, Postdoctoral Scholar)
-  + Diana Powell (13th author, Assistant Professor)
 
