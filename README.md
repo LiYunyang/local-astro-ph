@@ -1,6 +1,10 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Thu Dec 24 20:34:10 CST 2026)
+## Latest Astro-ph Papers (Generated on Fri Dec 25 19:32:02 CST 2026)
+
+- **A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42**
+[https://arxiv.org/abs/2612.41350]
+  + Juliang Li? (7th author, Postdoctoral Scholar)
 
 - **Updated StarHorse results for Gaia DR3 stars: Sharper maps of the inner Milky Way and beyond**
 [https://arxiv.org/abs/2612.38859]
@@ -68,35 +72,4 @@
 - **Determination of Bubble Wall Velocity from Entropy Production**
 [https://arxiv.org/abs/2612.31337]
   + Marcela Carena (1th author, Senior Member)
-
-- **Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints**
-[https://arxiv.org/abs/2612.29400]
-  + Wayne Hu (3th author, Senior Member)
-
-- **A recently disrupted globular cluster in the inner Galaxy revealed by an overdensity of nitrogen-rich stars in Gaia DR4**
-[https://arxiv.org/abs/2612.28773]
-  + Alexander Ji (5th author, Senior Member)
-  + Hillary Andales (8th author, Graduate Student)
-
-- **CosmoTherm: a numerical framework for cosmological thermalization and CMB spectral distortions**
-[https://arxiv.org/abs/2612.28539]
-  + Wayne Hu (8th author, Senior Member)
-  + David Zegeye (15th author, Graduate Student)
-
-- **Dual AGN Candidate in the Host of the Wide-Separation Lensed Quasar SDSS J1326+4806**
-[https://arxiv.org/abs/2612.28514]
-  + Michael D. Gladders (3th author, Professor)
-  + Erik Solhaug (4th author, Graduate Student)
-
-- **HAT-P-11b with NIRSpec/G395H: A Warm Neptune with CO2, Aerosols, and No Evidence for Sulphur Photochemistry**
-[https://arxiv.org/abs/2612.27513]
-  + Michael Radica (6th author, Postdoctoral Scholar)
-
-- **CMB lensing by cosmic voids derived from the distribution of rich clusters**
-[https://arxiv.org/abs/2612.27365]
-  + Gabriela Marques (6th author, Associate Fellow)
-
-- **Dark Matter from a Second-Order Phase Transition**
-[https://arxiv.org/abs/2612.27342]
-  + Edward Kolb (1th author, Senior Member)
 
