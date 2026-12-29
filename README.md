@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Mon Dec 28 19:40:12 CST 2026)
+## Latest Astro-ph Papers (Generated on Mon Dec 28 20:47:34 CST 2026)
 
 - **A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42**
 [https://arxiv.org/abs/2612.41350]
