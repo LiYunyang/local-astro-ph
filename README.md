@@ -1,6 +1,10 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Mon Dec 28 20:47:34 CST 2026)
+## Latest Astro-ph Papers (Generated on Tue Dec 29 19:32:05 CST 2026)
+
+- **The CARMENES search for exoplanets around M dwarfs. Two planets orbiting the M dwarf TOI-2285 that probe the radius valley**
+[https://arxiv.org/abs/2612.42151]
+  + Rafael Luque? (19th author, Postdoctoral Scholar)
 
 - **A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42**
 [https://arxiv.org/abs/2612.41350]
@@ -62,14 +66,4 @@
 - **Schrödinger's Alarming Phenomenon**
 [https://arxiv.org/abs/2612.31588]
   + Edward Kolb (1th author, Senior Member)
-
-- **Two Clocks at the Shock: What is the Bottleneck for Cosmic-Ray Acceleration at Supernova Remnants?**
-[https://arxiv.org/abs/2612.29556]
-  + Emily Simon (1th author, Graduate Student)
-  + Damiano Caprioli (2th author, Associate Professor)
-  + Benedikt Schroer (6th author, Postdoctoral Scholar)
-
-- **Determination of Bubble Wall Velocity from Entropy Production**
-[https://arxiv.org/abs/2612.31337]
-  + Marcela Carena (1th author, Senior Member)
 
