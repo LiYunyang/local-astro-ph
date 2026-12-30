@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Tue Dec 29 19:32:05 CST 2026)
+## Latest Astro-ph Papers (Generated on Tue Dec 29 20:34:20 CST 2026)
 
 - **The CARMENES search for exoplanets around M dwarfs. Two planets orbiting the M dwarf TOI-2285 that probe the radius valley**
 [https://arxiv.org/abs/2612.42151]
