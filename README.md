@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Thu Dec 31 19:32:11 CST 2026)
+## Latest Astro-ph Papers (Generated on Thu Dec 31 20:34:30 CST 2026)
 
 - **A candidate milli-parsec-scale supermassive black hole binary revealed by optical periodic variability with a phase flip**
 [https://arxiv.org/abs/2612.48068]
