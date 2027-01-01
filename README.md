@@ -1,6 +1,10 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Wed Dec 30 20:34:12 CST 2026)
+## Latest Astro-ph Papers (Generated on Thu Dec 31 19:32:11 CST 2026)
+
+- **A candidate milli-parsec-scale supermassive black hole binary revealed by optical periodic variability with a phase flip**
+[https://arxiv.org/abs/2612.48068]
+  + David Martin? (19th author, Graduate Student)
 
 - **The CARMENES search for exoplanets around M dwarfs. Two planets orbiting the M dwarf TOI-2285 that probe the radius valley**
 [https://arxiv.org/abs/2612.42151]
@@ -13,21 +17,4 @@
 - **Updated StarHorse results for Gaia DR3 stars: Sharper maps of the inner Milky Way and beyond**
 [https://arxiv.org/abs/2612.38859]
   + Guilherme Limberg (6th author, KICP Fellow)
-
-- **An ultramassive black hole 7.1 Gyr ago in the first Einstein spiral gravitational lens**
-[https://arxiv.org/abs/2612.37694]
-  + Anowar Shajib (1th author, KICP and Einstein Fellow)
-
-- **A kink in the Orphan-Chenab stream constrains the past orbit of the LMC**
-[https://arxiv.org/abs/2612.37648]
-  + Alexander Ji (7th author, Senior Member)
-  + Guilherme Limberg (10th author, KICP Fellow)
-
-- **Direct classification of stellar evolutionary stages from fundamental stellar parameters**
-[https://arxiv.org/abs/2612.35668]
-  + Rafael Luque? (3th author, Postdoctoral Scholar)
-
-- **Fast Machine Learning for Science: A Community Vision**
-[https://arxiv.org/abs/2612.37467]
-  + David Miller (14th author, Senior Member)
 
