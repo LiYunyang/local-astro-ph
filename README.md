@@ -1,6 +1,6 @@
 # KICP/A&A astro-ph listing
 
-## Latest Astro-ph Papers (Generated on Thu Dec 31 20:34:30 CST 2026)
+## Latest Astro-ph Papers (Generated on Fri Jan  1 19:31:41 CST 2027)
 
 - **A candidate milli-parsec-scale supermassive black hole binary revealed by optical periodic variability with a phase flip**
 [https://arxiv.org/abs/2612.48068]
@@ -13,8 +13,4 @@
 - **A bound tertiary to a dormant black hole. Relative astrometry from epoch images of Gaia BH42**
 [https://arxiv.org/abs/2612.41350]
   + Juliang Li? (7th author, Postdoctoral Scholar)
-
-- **Updated StarHorse results for Gaia DR3 stars: Sharper maps of the inner Milky Way and beyond**
-[https://arxiv.org/abs/2612.38859]
-  + Guilherme Limberg (6th author, KICP Fellow)
 
